@@ -1,0 +1,44 @@
+Vector,Tier,Points,Type
+Initiative type,Strategic initiative,10,Core
+Initiative type,Fulfils a quarterly OKR,8,Core
+Initiative type,New capability,6,Core
+Initiative type,Enhancement,4,Core
+Funding type,Capitalizable,4,Core
+Funding type,Non-capitalizable,2,Core
+Implementation type,New feature,6,Core
+Implementation type,Performance enhancement,5,Core
+Implementation type,Enhancement,4,Core
+Implementation type,Technical debt,3,Core
+Cost benefit,$100K,2,Core
+Cost benefit,$500K,5,Core
+Cost benefit,$1M,8,Core
+Cost benefit,$2M,10,Core
+Experience impact,Paves the way for a coming feature,9,Core
+Experience impact,Reduces support tickets,7,Core
+Experience impact,Improves the experience,5,Core
+Experience impact,No direct impact,1,Core
+Effort,XS,1,Core
+Effort,S,2,Core
+Effort,M,3,Core
+Effort,L,5,Core
+Effort,XL,8,Core
+Strategic alignment,Tied to a company strategic goal,10,Optional extension
+Strategic alignment,Supports a business-unit goal,7,Optional extension
+Strategic alignment,Supports a team goal,4,Optional extension
+Strategic alignment,Not tied to a goal,1,Optional extension
+Reach,Platform-wide (all teams),10,Optional extension
+Reach,Several value streams,7,Optional extension
+Reach,One value stream,4,Optional extension
+Reach,One team,2,Optional extension
+Enabler / dependency,Foundation that blocks other work,10,Optional extension
+Enabler / dependency,Enables several initiatives,6,Optional extension
+Enabler / dependency,Standalone,2,Optional extension
+Risk and compliance,Closes a security or audit gap,10,Optional extension
+Risk and compliance,Reduces operational risk,6,Optional extension
+Risk and compliance,No risk impact,1,Optional extension
+Evidence strength,"Backed by data (NPS, tickets, telemetry)",10,Optional extension
+Evidence strength,Backed by direct user feedback,6,Optional extension
+Evidence strength,Opinion only,2,Optional extension
+Time sensitivity,Hard deadline or peak-season window,10,Optional extension
+Time sensitivity,Soft target date,5,Optional extension
+Time sensitivity,No date,1,Optional extension
