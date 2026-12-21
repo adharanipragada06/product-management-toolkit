@@ -1,0 +1,9 @@
+Team,Month,Active users,Eligible users,Adoption rate,Teams using new capability,Support requests,Office hours attendees,NPS,Notes
+Team Alpha,2026-01,18,30,60%,No,14,3,18,Early adopter
+Team Alpha,2026-02,22,30,73%,Yes,11,4,24,Using new capability
+Team Beta,2026-01,6,25,24%,No,9,1,5,Still on old tooling
+Team Beta,2026-02,11,25,44%,No,12,3,12,Champion started
+Team Gamma,2026-01,30,40,75%,Yes,8,2,30,Beta customer
+Team Gamma,2026-02,33,40,83%,Yes,6,2,34,Strong adoption
+Team Delta,2026-01,4,20,20%,No,6,0,-5,Skeptical of platform
+Team Delta,2026-02,7,20,35%,No,8,2,2,Joined office hours

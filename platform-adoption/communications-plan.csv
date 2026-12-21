@@ -1,0 +1,9 @@
+Audience,Message,Channel,Owner,Timing,Frequency,Success measure,Status
+All platform users,What is new this month,Email newsletter,Product owner,First Monday,Monthly,Open rate above 45%,Planned
+Champions,Preview of upcoming features and request for feedback,Champions channel,Product owner,Two weeks before release,Per release,Feedback from 70% of champions,Planned
+Engineering leaders,Adoption progress and blockers,Slide in leadership meeting,Executive sponsor,Quarterly review,Quarterly,Decisions on blockers made within 2 weeks,Planned
+New teams,Getting started guide and who to ask,Welcome email and intro call,Platform engineer,Within 3 days of joining,Per new team,First use within 14 days,Planned
+Beta customers,What changed because of your feedback,Direct note,Product owner,One week after beta ends,Per beta,All beta teams receive a note,Planned
+Support team,Release notes and known problems,Support channel and briefing,Product owner,Before each release,Per release,Briefing held before release,Planned
+All platform users,Retiring an old tool or feature,Email and in-product notice,Product owner,90 and 30 days before retirement,Per retirement,Fewer than 5% still using at retirement,Planned
+All platform users,Results of the latest survey and our actions,Email and community session,Product owner,Within a month of survey close,Quarterly,Survey response rate above 30%,Planned
