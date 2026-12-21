@@ -17,9 +17,9 @@ Other product managers and platform teams can adapt these structures for their o
 | `prioritization-framework/` | A weighted scoring model for ranking work across product, engineering and architecture, with tiers, an effort divisor and a tie-break rule |
 | `ai-spec-driven-workflow/` | Four reusable AI skills that turn a rough idea into an intent, spec, features and user stories, with a human approval gate at every stage, plus a worked example |
 | `platform-adoption/` | Community of practice, champions and beta customers, office hours, an NPS survey template and a communications plan |
-| `operational-readiness/` | A release readiness checklist and change-enablement approval template with an audit trail |
-| `vendor-and-finops/` | A build-vs-buy evaluation matrix, license cost tracker and quarterly cloud cost review template |
-| `templates/` | PRD, roadmap and monthly review, incident post-mortem and developer empathy session guide |
+| `operational-readiness/` | **Coming soon.** A release readiness checklist and change-enablement approval template with an audit trail |
+| `vendor-and-finops/` | **Coming soon.** A build-vs-buy evaluation matrix, license cost tracker and quarterly cloud cost review template |
+| `templates/` | **Coming soon.** PRD, roadmap and monthly review, incident post-mortem and developer empathy session guide |
 
 Folders are added one at a time. Anything marked "coming soon" is not yet published.
 

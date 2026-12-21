@@ -28,7 +28,7 @@ approved_date:
 
 - A skill reads the document it is built from and **refuses to run** unless `status` is `approved` and `approved_by` is filled in.
 - No skill ever approves anything. A person edits the header, saves, and then runs the next skill.
-- Every document points back to its source (`source_intent`, `source_spec`, `source_spec`, `source_feature`), so the chain can be traced.
+- Every document points back to its source (`source_intent`, `source_spec`, `source_feature`), so the chain can be traced.
 
 ## Traceability
 
