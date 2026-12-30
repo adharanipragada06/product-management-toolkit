@@ -1,0 +1,9 @@
+Requirement ID,Requirement,Source (regulation or policy),Control,Evidence,Owner,Status,Due date,Last reviewed,Notes
+REQ-001,Keep an audit trail of all changes to invoice records,Sample financial reporting policy,Immutable change log,Log export and sample review,Platform lead,Implemented,2026-01-31,2026-01-15,Fictional example
+REQ-002,Restrict access to payment data to approved roles,Sample privacy policy,Role-based access control,Quarterly access review,Security lead,Implemented,2026-02-28,2026-01-20,Fictional example
+REQ-003,Encrypt sensitive data in transit and at rest,Sample security standard,TLS and storage encryption,Configuration report,Security lead,Implemented,2026-01-31,2026-01-18,Fictional example
+REQ-004,Retain records for seven years then delete,Sample records retention policy,Retention schedule and purge job,Job logs and deletion report,Data owner,In progress,2026-03-31,2026-01-10,Fictional example
+REQ-005,Approve every production change before deployment,Sample change management policy,Change approval workflow,Approved change records,Release manager,Implemented,2026-01-31,2026-01-22,Fictional example
+REQ-006,Test disaster recovery every year,Sample resilience standard,DR exercise,Test report and sign-off,Operations lead,Planned,2026-06-30,2026-01-05,Fictional example
+REQ-007,Report data breaches within the required window,Sample privacy regulation,Incident response runbook,Tabletop exercise record,Compliance lead,In progress,2026-04-15,2026-01-12,Fictional example
+REQ-008,Vendor risk review before onboarding,Sample third-party policy,Vendor assessment,Completed assessments,Procurement lead,Not started,2026-05-31,,Fictional example
