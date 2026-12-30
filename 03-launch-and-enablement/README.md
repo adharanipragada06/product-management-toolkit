@@ -1,6 +1,6 @@
-# Platform Adoption
+# Launch and Enablement
 
-A set of practical templates for getting people to actually use a platform once it is built. They cover who helps drive adoption, how to test with early customers, how to keep a steady feedback loop, how to measure satisfaction, and how to communicate.
+A set of practical templates for launching a product and getting people to actually use it. They cover who helps drive adoption, how to test with early customers, how to roll out in stages, how to run experiments, how to keep a steady feedback loop, how to measure satisfaction, and how to communicate.
 
 *All names, numbers and scenarios are fictional and written to show the structure. Nothing comes from an employer or client. See [DISCLAIMER.md](../DISCLAIMER.md).*
 
@@ -18,6 +18,8 @@ A platform can be technically sound and still go unused. Teams keep their old to
 | [nps-survey-template.md](nps-survey-template.md) | A short survey, how to score it and how to turn answers into actions |
 | [communications-plan.csv](communications-plan.csv) | A plan template with audience, message, channel, owner and timing, filled with sample rows |
 | [adoption-metrics-tracker.csv](adoption-metrics-tracker.csv) | A tracker for adoption measures by team, filled with sample data |
+| [pilot-to-scale-rollout-plan.md](pilot-to-scale-rollout-plan.md) | A staged rollout from MVP to beta, pilot and general availability, with go and no-go gates |
+| [ab-test-plan-and-results.md](ab-test-plan-and-results.md) | An experiment plan with the decision rule written before launch, plus a results section |
 
 ## How the pieces fit
 

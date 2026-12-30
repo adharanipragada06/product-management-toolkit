@@ -9,7 +9,7 @@ The intent is stage 1 of 4: intent, spec, features, stories. It states the probl
 
 ## Inputs
 - The user's notes or a short description of the problem.
-- The template at `ai-spec-driven-workflow/templates/01-intent-template.md`.
+- The template at `02-requirements-and-delivery/ai-spec-driven-workflow/templates/01-intent-template.md`.
 
 ## Steps
 1. Read the user's notes and the template.

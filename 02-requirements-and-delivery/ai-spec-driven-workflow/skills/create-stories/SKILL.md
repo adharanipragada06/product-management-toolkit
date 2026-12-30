@@ -9,7 +9,7 @@ Stories are stage 4 of 4: intent, spec, features, stories. They split one approv
 
 ## Inputs
 - The path to one feature file, such as `features/FEAT-001-short-name.md`.
-- The template at `ai-spec-driven-workflow/templates/04-story-template.md`.
+- The template at `02-requirements-and-delivery/ai-spec-driven-workflow/templates/04-story-template.md`.
 
 ## Approval gate (do this first)
 Read the front matter of the feature. Continue only if `status` is `approved` (ignore capital letters, so `Approved` counts) and `approved_by` is not empty. Otherwise stop, say which condition failed, and do not write any file.

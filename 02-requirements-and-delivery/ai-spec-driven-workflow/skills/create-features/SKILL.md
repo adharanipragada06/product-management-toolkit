@@ -9,7 +9,7 @@ Features are stage 3 of 4: intent, spec, features, stories. They group spec requ
 
 ## Inputs
 - The path to a spec file, such as `02-spec.md`.
-- The template at `ai-spec-driven-workflow/templates/03-feature-template.md`.
+- The template at `02-requirements-and-delivery/ai-spec-driven-workflow/templates/03-feature-template.md`.
 
 ## Approval gate (do this first)
 Read the front matter of the spec. Continue only if `status` is `approved` (ignore capital letters, so `Approved` counts) and `approved_by` is not empty. Otherwise stop, say which condition failed, and do not write any file.

@@ -50,7 +50,7 @@ Each new intent gets its own folder next to the example.
 
 Name the skill and the input file in a plain sentence, for example:
 
-> Run the create-spec skill on `ai-spec-driven-workflow/example-onboarding-portal/01-intent.md`
+> Run the create-spec skill on `02-requirements-and-delivery/ai-spec-driven-workflow/example-onboarding-portal/01-intent.md`
 
 The skill reads the input, checks the approval gate, and writes the next document as a draft. Review it, edit it if needed, approve it by editing the header, and move to the next stage.
 

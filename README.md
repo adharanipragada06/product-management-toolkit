@@ -14,12 +14,14 @@ Other product managers and platform teams can adapt these structures for their o
 
 | Folder | What it gives you |
 |---|---|
-| `prioritization-framework/` | A weighted scoring model for ranking work across product, engineering and architecture, with tiers, an effort divisor and a tie-break rule |
-| `ai-spec-driven-workflow/` | Four reusable AI skills that turn a rough idea into an intent, spec, features and user stories, with a human approval gate at every stage, plus a worked example |
-| `platform-adoption/` | Community of practice, champions and beta customers, office hours, an NPS survey template and a communications plan |
-| `operational-readiness/` | A release readiness checklist, a change-enablement approval template with an audit trail and a compliance requirements tracker |
+| `01-discovery-and-strategy/` | A customer empathy session guide, a roadmap and monthly review template, and a weighted prioritization framework |
+| `02-requirements-and-delivery/` | A PRD, a technical requirements and API spec, and four reusable AI skills that turn an idea into an intent, spec, features and stories |
+| `03-launch-and-enablement/` | Beta customers, champions, office hours, NPS survey, communications plan, adoption metrics, a pilot-to-scale rollout plan and an A/B test plan |
+| `04-operations-and-compliance/` | A release readiness checklist, change-enablement approvals with an audit trail, a compliance requirements tracker and an incident post-mortem |
+| `05-measurement-and-lifecycle/` | A product KPI scorecard and a lifecycle and end-of-life plan |
 | `vendor-and-finops/` | **Coming soon.** A build-vs-buy evaluation matrix, license cost tracker and quarterly cloud cost review template |
-| `templates/` | PRD, technical requirements and API spec, roadmap and monthly review, customer empathy session guide, A/B test plan, pilot-to-scale rollout plan, KPI scorecard, incident post-mortem and product lifecycle and end-of-life plan |
+
+The numbered folders follow the life of a product, from discovery to retirement.
 
 Folders are added one at a time. Anything marked "coming soon" is not yet published.
 

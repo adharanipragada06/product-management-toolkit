@@ -9,7 +9,7 @@ The spec is stage 2 of 4: intent, spec, features, stories. It turns the approved
 
 ## Inputs
 - The path to an intent file, such as `01-intent.md`.
-- The template at `ai-spec-driven-workflow/templates/02-spec-template.md`.
+- The template at `02-requirements-and-delivery/ai-spec-driven-workflow/templates/02-spec-template.md`.
 
 ## Approval gate (do this first)
 Read the front matter of the intent. Continue only if `status` is `approved` (ignore capital letters, so `Approved` counts) and `approved_by` is not empty. Otherwise stop, say which condition failed, and do not write any file.
