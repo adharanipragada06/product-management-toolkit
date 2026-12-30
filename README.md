@@ -4,7 +4,7 @@ Practical templates and frameworks for platform and AI-enabled product managemen
 
 ## What this is
 
-A working set of the tools I use to run product work: how to decide what to build first, how to drive adoption of a platform, how to gate releases safely, and how to make vendor and cost decisions. Each folder stands alone and can be copied into your own team's workflow.
+A working set of the tools I use to run product work, from understanding customers and deciding what to build first, through requirements, launch and adoption, safe releases and compliance, to measuring results and retiring a product. Each folder stands alone and can be copied into your own team's workflow.
 
 ## Why it is public
 
