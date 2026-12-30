@@ -1,0 +1,7 @@
+Tool,Vendor,Purpose,Owner team,Business owner,License type,Licenses purchased,Licenses assigned,Licenses active (last 90 days),Utilization percent,Unit cost per year,Annual cost,Renewal date,Notice period (days),Auto renew,Contract end,Action,Notes
+Example Design Suite,Vendor A,Design and prototyping,Design,Design lead,Per seat,50,46,38,76,300,15000,2026-09-30,60,Yes,2026-09-30,Right-size to 40 seats,Fictional example
+Example Monitoring Platform,Vendor B,Observability,Platform engineering,Platform lead,Usage based,n/a,n/a,n/a,n/a,n/a,120000,2027-02-28,90,No,2027-02-28,Renegotiate volume tier,Fictional example
+Example Ticketing Tool,Vendor C,Issue tracking,Engineering,Engineering director,Per seat,400,390,372,93,96,38400,2026-12-31,45,Yes,2026-12-31,Renew as is,Fictional example
+Example Survey Tool,Vendor D,Customer surveys,Product,Product director,Per seat,10,10,3,30,600,6000,2026-07-15,30,Yes,2026-07-15,Cancel or consolidate,Fictional example
+Example Security Scanner,Vendor E,Vulnerability scanning,Security,Security lead,Per repository,200,180,175,88,150,30000,2027-03-31,60,Yes,2027-03-31,Review at renewal,Fictional example
+Example Documentation Platform,Vendor F,Knowledge base,Engineering,Engineering director,Per seat,300,280,190,63,120,36000,2026-11-30,60,Yes,2026-11-30,Right-size and add a champion program,Fictional example

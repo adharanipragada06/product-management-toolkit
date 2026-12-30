@@ -19,11 +19,9 @@ Other product managers and platform teams can adapt these structures for their o
 | `03-launch-and-enablement/` | Beta customers, champions, office hours, NPS survey, communications plan, adoption metrics, a pilot-to-scale rollout plan and an A/B test plan |
 | `04-operations-and-compliance/` | A release readiness checklist, change-enablement approvals with an audit trail, a compliance requirements tracker and an incident post-mortem |
 | `05-measurement-and-lifecycle/` | A product KPI scorecard and a lifecycle and end-of-life plan |
-| `vendor-and-finops/` | **Coming soon.** A build-vs-buy evaluation matrix, license cost tracker and quarterly cloud cost review template |
+| `vendor-and-finops/` | A build-vs-buy evaluation matrix, a license cost tracker and a quarterly cloud cost review template |
 
-The numbered folders follow the life of a product, from discovery to retirement.
-
-Folders are added one at a time. Anything marked "coming soon" is not yet published.
+The numbered folders follow the life of a product, from discovery to retirement. `vendor-and-finops/` sits alongside them because it applies at every stage.
 
 ## How to use it
 
